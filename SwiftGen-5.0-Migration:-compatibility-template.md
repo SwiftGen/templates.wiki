@@ -18,7 +18,8 @@ StoryboardScene.Photos.editVC.instantiate()
 
 To help you transition, you can imagine use the compatibility template below — in addition to SwiftGen 5.0's new `swift3` template — to generate some compatibility functions with deprecation warnings. This template re-generates the old functions calling the new API, but marked with the `@available(*, deprecated, renamed: …)` annotations, allowing you to use Xcode's Fix-It feature to let Xcode do the heavy lifting and apply the renaming for you.
 
-⚠️ Note: this compatibility template is provided here as a tip and convenience, but is not intended to be used as a long-term template — but only during your small refactoring to migrate to SwiftGen 5.0. This template won't be bundled in SwiftGen 5.0 (as it's only a tip to use during migration) and won't be maintained. It's just provided as a courtesy but isn't unit-tested and won't have long-term support.
+⚠️ Note: this compatibility template is provided here as a tip and convenience; it is not intended to be used as a long-term template — but only during your small refactoring to migrate to SwiftGen 5.0.  
+This template won't be bundled in SwiftGen 5.0 (as it's only a tip to use during migration) and won't be maintained. It's only provided as a courtesy, but isn't unit-tested and won't have long-term support.
 
 ## The template
 
